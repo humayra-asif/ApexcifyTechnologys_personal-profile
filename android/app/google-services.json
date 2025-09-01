@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "630030234282",
+    "project_id": "medico-43fb0",
+    "storage_bucket": "medico-43fb0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630030234282:android:b6e9bb6930245e0ab256d3",
+        "android_client_info": {
+          "package_name": "com.exampl.rebuy_getx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOaw8Gw1dwMRs2kWPAucCpNNevmWdDWo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630030234282:android:7dbeaf3e5a95ef5bb256d3",
+        "android_client_info": {
+          "package_name": "com.example.assigmedico"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOaw8Gw1dwMRs2kWPAucCpNNevmWdDWo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630030234282:android:fc95fb0e2f5dcec7b256d3",
+        "android_client_info": {
+          "package_name": "com.example.personalprofile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOaw8Gw1dwMRs2kWPAucCpNNevmWdDWo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630030234282:android:8e65c3e56b8dbbb8b256d3",
+        "android_client_info": {
+          "package_name": "com.example.re_buy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOaw8Gw1dwMRs2kWPAucCpNNevmWdDWo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630030234282:android:cf8a91e8f804b63bb256d3",
+        "android_client_info": {
+          "package_name": "com.example.rebuy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOaw8Gw1dwMRs2kWPAucCpNNevmWdDWo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
